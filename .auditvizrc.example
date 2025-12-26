@@ -1,0 +1,28 @@
+# AuditViz Configuration
+# Place this file at the root of your project as .auditvizrc
+
+# Ignore specific CVEs (with optional expiry dates)
+ignore:
+  # - cve: "CVE-2021-12345"
+  #   reason: "False positive - not using affected feature"
+  #   expires: "2025-12-31"
+  
+  # - cve: "GHSA-xxxx-xxxx-xxxx"
+  #   reason: "Accepted risk - low impact in our use case"
+  #   expires: "2025-06-30"
+
+# Severity threshold for CI/CD (critical, high, moderate, low, info)
+severity_threshold: "high"
+
+# Only check production dependencies
+prod_only: false
+
+# Automatically save scan results to history
+auto_save: true
+
+# Exit code behavior
+exit_on_vulnerabilities:
+  critical: true
+  high: true
+  moderate: false
+  low: false

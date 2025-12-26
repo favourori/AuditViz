@@ -1,0 +1,30 @@
+{
+  "name": "auditviz",
+  "version": "1.0.0",
+  "description": "Dependency vulnerability scanner with visual intelligence across npm, yarn, pnpm, pip, and bundler",
+  "main": "src/cli.js",
+  "bin": {
+    "auditviz": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "security",
+    "vulnerability",
+    "audit",
+    "npm",
+    "dependencies"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.2",
+    "js-yaml": "^4.1.1",
+    "ora": "^5.4.1"
+  }
+}
